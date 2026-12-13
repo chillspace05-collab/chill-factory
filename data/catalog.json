@@ -4505,5 +4505,100 @@
   "preview": "img/school-word-search.jpg",
   "key_img": "img/school-word-search-key.jpg",
   "pin": "img/school-word-search-pin.jpg"
+ },
+ {
+  "slug": "garden-word-search",
+  "type": "word-search",
+  "theme": "garden",
+  "title": "Free Printable Garden Word Search for Kids (3 Levels + Answer Key)",
+  "short": "Garden Word Search",
+  "pages": 4,
+  "words": [
+   "BLOOM",
+   "DAISY",
+   "FLOWER",
+   "LEAF",
+   "RAKE",
+   "ROOT",
+   "ROSE",
+   "SEED",
+   "SHOVEL",
+   "SOIL",
+   "SPROUT",
+   "SUNSHINE",
+   "TULIP",
+   "WATER",
+   "WORM"
+  ],
+  "levels": [
+   "easy",
+   "medium",
+   "hard"
+  ],
+  "upsell": "elarza",
+  "created": "2026-12-13",
+  "pdf": "files/garden-word-search.pdf",
+  "kb": 37,
+  "preview": "img/garden-word-search.jpg",
+  "key_img": "img/garden-word-search-key.jpg",
+  "pin": "img/garden-word-search-pin.jpg"
+ },
+ {
+  "slug": "mazes-for-kids-set-21",
+  "type": "mazes",
+  "theme": null,
+  "title": "Free Printable Mazes for Kids – Set 21 (Easy to Hard + Solutions)",
+  "short": "Mazes for Kids Set 21",
+  "pages": 7,
+  "words": [],
+  "levels": [
+   "easy",
+   "medium",
+   "hard"
+  ],
+  "upsell": "preschool-mega-pack-2",
+  "created": "2026-12-13",
+  "pdf": "files/mazes-for-kids-set-21.pdf",
+  "kb": 60,
+  "preview": "img/mazes-for-kids-set-21.jpg",
+  "key_img": "img/mazes-for-kids-set-21-key.jpg",
+  "pin": "img/mazes-for-kids-set-21-pin.jpg"
+ },
+ {
+  "slug": "spring-word-search",
+  "type": "word-search",
+  "theme": "spring",
+  "title": "Free Printable Spring Word Search for Kids (3 Levels + Answer Key)",
+  "short": "Spring Word Search",
+  "pages": 4,
+  "words": [
+   "BIRD",
+   "BLOSSOM",
+   "BUD",
+   "BUNNY",
+   "BUTTERFLY",
+   "CHICK",
+   "EGG",
+   "FLOWER",
+   "GREEN",
+   "KITE",
+   "MUD",
+   "NEST",
+   "PUDDLE",
+   "RAIN",
+   "TULIP"
+  ],
+  "levels": [
+   "easy",
+   "medium",
+   "hard"
+  ],
+  "upsell": "elarza",
+  "created": "2026-12-13",
+  "pdf": "files/spring-word-search.pdf",
+  "kb": 37,
+  "preview": "img/spring-word-search.jpg",
+  "key_img": "img/spring-word-search-key.jpg",
+  "pin": "img/spring-word-search-pin.jpg"
  }
 ]
