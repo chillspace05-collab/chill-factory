@@ -4709,5 +4709,100 @@
   "preview": "img/halloween-word-search.jpg",
   "key_img": "img/halloween-word-search-key.jpg",
   "pin": "img/halloween-word-search-pin.jpg"
+ },
+ {
+  "slug": "st-patricks-word-search",
+  "type": "word-search",
+  "theme": "st-patricks",
+  "title": "Free Printable St. Patrick's Day Word Search for Kids (3 Levels + Answer Key)",
+  "short": "St. Patrick's Day Word Search",
+  "pages": 4,
+  "words": [
+   "CHARM",
+   "CLOVER",
+   "COINS",
+   "GOLD",
+   "GREEN",
+   "HAT",
+   "IRISH",
+   "LEPRECHAUN",
+   "LUCK",
+   "LUCKY",
+   "MARCH",
+   "PARADE",
+   "POT",
+   "RAINBOW",
+   "SHAMROCK"
+  ],
+  "levels": [
+   "easy",
+   "medium",
+   "hard"
+  ],
+  "upsell": "preschool-mega-pack",
+  "created": "2026-12-15",
+  "pdf": "files/st-patricks-word-search.pdf",
+  "kb": 37,
+  "preview": "img/st-patricks-word-search.jpg",
+  "key_img": "img/st-patricks-word-search-key.jpg",
+  "pin": "img/st-patricks-word-search-pin.jpg"
+ },
+ {
+  "slug": "earth-day-word-search",
+  "type": "word-search",
+  "theme": "earth-day",
+  "title": "Free Printable Earth Day Word Search for Kids (3 Levels + Answer Key)",
+  "short": "Earth Day Word Search",
+  "pages": 4,
+  "words": [
+   "CLEAN",
+   "COMPOST",
+   "EARTH",
+   "GREEN",
+   "NATURE",
+   "OCEAN",
+   "PLANET",
+   "PLANT",
+   "RECYCLE",
+   "REDUCE",
+   "REUSE",
+   "SEED",
+   "SOLAR",
+   "TREE",
+   "WATER"
+  ],
+  "levels": [
+   "easy",
+   "medium",
+   "hard"
+  ],
+  "upsell": "elarza",
+  "created": "2026-12-15",
+  "pdf": "files/earth-day-word-search.pdf",
+  "kb": 36,
+  "preview": "img/earth-day-word-search.jpg",
+  "key_img": "img/earth-day-word-search-key.jpg",
+  "pin": "img/earth-day-word-search-pin.jpg"
+ },
+ {
+  "slug": "mazes-for-kids-set-22",
+  "type": "mazes",
+  "theme": null,
+  "title": "Free Printable Mazes for Kids – Set 22 (Easy to Hard + Solutions)",
+  "short": "Mazes for Kids Set 22",
+  "pages": 7,
+  "words": [],
+  "levels": [
+   "easy",
+   "medium",
+   "hard"
+  ],
+  "upsell": "preschool-mega-pack-2",
+  "created": "2026-12-15",
+  "pdf": "files/mazes-for-kids-set-22.pdf",
+  "kb": 59,
+  "preview": "img/mazes-for-kids-set-22.jpg",
+  "key_img": "img/mazes-for-kids-set-22-key.jpg",
+  "pin": "img/mazes-for-kids-set-22-pin.jpg"
  }
 ]
