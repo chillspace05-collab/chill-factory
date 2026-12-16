@@ -4804,5 +4804,113 @@
   "preview": "img/mazes-for-kids-set-22.jpg",
   "key_img": "img/mazes-for-kids-set-22-key.jpg",
   "pin": "img/mazes-for-kids-set-22-pin.jpg"
+ },
+ {
+  "slug": "mothers-day-word-search",
+  "type": "word-search",
+  "theme": "mothers-day",
+  "title": "Free Printable Mother's Day Word Search for Kids (3 Levels + Answer Key)",
+  "short": "Mother's Day Word Search",
+  "pages": 4,
+  "words": [
+   "BREAKFAST",
+   "CARD",
+   "CARING",
+   "FAMILY",
+   "FLOWERS",
+   "GIFT",
+   "HEART",
+   "KIND",
+   "KISS",
+   "MOM",
+   "ROSE",
+   "SMILE",
+   "THANKS"
+  ],
+  "levels": [
+   "easy",
+   "medium",
+   "hard"
+  ],
+  "upsell": "preschool-at-home-plan",
+  "created": "2026-12-16",
+  "pdf": "files/mothers-day-word-search.pdf",
+  "kb": 37,
+  "preview": "img/mothers-day-word-search.jpg",
+  "key_img": "img/mothers-day-word-search-key.jpg",
+  "pin": "img/mothers-day-word-search-pin.jpg"
+ },
+ {
+  "slug": "fathers-day-word-search",
+  "type": "word-search",
+  "theme": "fathers-day",
+  "title": "Free Printable Father's Day Word Search for Kids (3 Levels + Answer Key)",
+  "short": "Father's Day Word Search",
+  "pages": 4,
+  "words": [
+   "CARD",
+   "DAD",
+   "FAMILY",
+   "FISHING",
+   "GIFT",
+   "GRILL",
+   "HERO",
+   "HUG",
+   "LOVE",
+   "PLAY",
+   "SMILE",
+   "THANKS",
+   "TIE",
+   "TOOLS"
+  ],
+  "levels": [
+   "easy",
+   "medium",
+   "hard"
+  ],
+  "upsell": "preschool-at-home-plan",
+  "created": "2026-12-16",
+  "pdf": "files/fathers-day-word-search.pdf",
+  "kb": 36,
+  "preview": "img/fathers-day-word-search.jpg",
+  "key_img": "img/fathers-day-word-search-key.jpg",
+  "pin": "img/fathers-day-word-search-pin.jpg"
+ },
+ {
+  "slug": "camping-word-search",
+  "type": "word-search",
+  "theme": "camping",
+  "title": "Free Printable Camping Word Search for Kids (3 Levels + Answer Key)",
+  "short": "Camping Word Search",
+  "pages": 4,
+  "words": [
+   "BACKPACK",
+   "CAMPFIRE",
+   "CANOE",
+   "COMPASS",
+   "FLASHLIGHT",
+   "FOREST",
+   "HIKE",
+   "LAKE",
+   "LANTERN",
+   "LOG",
+   "MAP",
+   "OWL",
+   "STARS",
+   "TENT",
+   "TRAIL"
+  ],
+  "levels": [
+   "easy",
+   "medium",
+   "hard"
+  ],
+  "upsell": "elarza",
+  "created": "2026-12-16",
+  "pdf": "files/camping-word-search.pdf",
+  "kb": 36,
+  "preview": "img/camping-word-search.jpg",
+  "key_img": "img/camping-word-search-key.jpg",
+  "pin": "img/camping-word-search-pin.jpg"
  }
 ]
